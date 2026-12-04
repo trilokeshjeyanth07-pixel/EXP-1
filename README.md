@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 1 – VERIFICATION OF KIRCHHOFF'S LAWS
 
-| **Name:** |  | **Reg. No.:** |  |
+| **Name:TRILOKESH JEYANTH V** |  | **Reg. No.:26007595** |  |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:4.12.2026** | | **Batch / Section: 26ODJ121** | |
 
 ---
 
@@ -54,14 +54,14 @@ b. To verify Kirchhoff's Current Law (KCL) for the given circuit.
 
 ### A. KVL circuit diagram
 
+<img width="900" height="1600" alt="WhatsApp Image 2026-12-04 at 10 27 00 PM" src="https://github.com/user-attachments/assets/0b6a6b97-b8f8-49ba-9f36-d003769563a8" />
 
 
 
 ### B. KCL circuit diagram
 
-*[ Insert the KCL circuit diagram here ]*
+<img width="1454" height="1600" alt="WhatsApp Image 2026-12-04 at 10 27 56 PM" src="https://github.com/user-attachments/assets/79c82665-1ce8-475e-a79e-3684f916f89b" />
 
-**Figure 2:** KCL verification circuit
 
 ## SIMULATION USING PROTEUS
 
@@ -69,53 +69,38 @@ Build the KVL and KCL circuits in Proteus using the same resistor values and sup
 
 ### A. KVL simulation
 
-*[ Paste the Proteus KVL simulation screenshot here ]*
+<img width="1920" height="1080" alt="Screenshot (10)" src="https://github.com/user-attachments/assets/ef807a7a-d4d9-41fa-9e43-f9d369d59958" />
 
-**Figure 3:** Proteus simulation of KVL circuit
 
 ### B. KCL simulation
 
-*[ Paste the Proteus KCL simulation screenshot here ]*
-
-**Figure 4:** Proteus simulation of KCL circuit
+<img width="1920" height="1080" alt="Screenshot (11)" src="https://github.com/user-attachments/assets/255bf10f-ea54-41ba-becc-ecd8436d60dc" />
 
 ## OBSERVATION AND TABULATION
 
 ### A. KVL – Voltage measurements
 
-| S. No. | Supply voltage Vs (V) | VR1 (V) | VR2 (V) | VR3 (V) | VR1 + VR2 + VR3 (V) |
-|:---:|:---:|:---:|:---:|:---:|:---:|
-| Theoritical |  |  |  | | |
-| Practical | | | | | |
+<img width="900" height="1600" alt="WhatsApp Image 2026-12-04 at 10 28 30 PM" src="https://github.com/user-attachments/assets/9169129f-0950-4116-8f80-af637f466dbc" />
 
 ### B. KCL – Current measurements
 
-| S. No. | Supply voltage Vs (V) | Total current It (A) | Branch current I1 (A) | Branch current I2 (A) | Branch current I3 (A) | I1 + I2 + I3 (A) |
-|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| Theoritical | | | | | | |
-| Practical | | | | | | |
+<img width="900" height="1600" alt="WhatsApp Image 2026-12-04 at 10 29 06 PM" src="https://github.com/user-attachments/assets/2965c61c-c5ea-42d5-980b-c1d35e5b8349" />
+
 
 ## CALCULATIONS
 
 ### A. KVL
 
-According to KVL, **Vs = VR1 + VR2 + VR3**.
+<img width="900" height="1600" alt="WhatsApp Image 2026-12-04 at 10 30 07 PM" src="https://github.com/user-attachments/assets/f3b5c085-59d1-42d9-b143-52f669e69052" />
 
-Substitute the observed values and verify that the algebraic sum of the voltage drops is approximately equal to the supply voltage.
+<img width="900" height="1600" alt="WhatsApp Image 2026-12-04 at 10 30 43 PM" src="https://github.com/user-attachments/assets/0c9e5f72-780f-4603-a016-d37ac8e98e9d" />
 
-*[ Paste the KVL calculation screenshot here ]*
-
-**Figure 5:** KVL calculation
 
 ### B. KCL
 
-According to KCL, **It = I1 + I2 + I3**.
+<img width="900" height="1600" alt="WhatsApp Image 2026-12-04 at 10 31 27 PM" src="https://github.com/user-attachments/assets/e812c734-f381-4871-9fe3-de79e6e6c6d5" />
 
-Substitute the observed values and verify that the total current entering the node is approximately equal to the sum of the branch currents.
-
-*[ Paste the KCL calculation screenshot here ]*
-
-**Figure 6:** KCL calculation
+<img width="900" height="1600" alt="WhatsApp Image 2026-12-04 at 10 31 55 PM" src="https://github.com/user-attachments/assets/58296482-e909-4a9f-a536-50ac714306d2" />
 
 ## RESULT
 
